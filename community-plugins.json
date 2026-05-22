@@ -28621,5 +28621,12 @@
     "author": "Nasser Alansari",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Renders Mermaid diagrams using the latest version, independent of the built-in bundled version.",
     "repo": "dacrystal/obsidian-mermaid-next-plugin"
+  },
+  {
+    "id": "obsidaiantoima",
+    "name": "Obsidian IMA Sync",
+    "author": "zhonxia",
+    "description": "Sync Obsidian notes to IMA knowledge base for AI-powered search and Q&A.",
+    "repo": "zhonxia/obsidian-ima-sync"
   }
 ]
