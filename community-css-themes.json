@@ -230,7 +230,7 @@
   },
   {
     "name": "Reverie",
-    "author": "santiyounger",
+    "author": "Santi Younger",
     "repo": "santiyounger/Reverie-Obsidian-Theme",
     "screenshot": "img/reverie-2020-09-14-dark.png",
     "modes": ["dark", "light"]
@@ -294,7 +294,7 @@
   },
   {
     "name": "Wasp",
-    "author": "santiyounger",
+    "author": "Santi Younger",
     "repo": "santiyounger/Wasp-Obsidian-Theme",
     "screenshot": "img/wasp-dark.png",
     "modes": ["dark", "light"]
@@ -1082,7 +1082,7 @@
   },
   {
     "name": "GitHubDHC",
-    "author": "scottkirvan",
+    "author": "Scott Kirvan",
     "repo": "scottkirvan/GitHubDHC",
     "screenshot": "imgs/thumbnail.png",
     "modes": ["dark"]
@@ -2888,7 +2888,7 @@
   },
   {
     "name": "Pensea",
-    "author": "y15865708228-pixel",
+    "author": "odo",
     "repo": "y15865708228-pixel/pensea-theme",
     "screenshot": "pensea.png",
     "modes": ["light", "dark"]
@@ -3237,6 +3237,13 @@
     "modes": ["dark"]
   },
   {
+    "name": "retro-larper",
+    "author": "hatemecha",
+    "repo": "hatemecha/retro-larper",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
+  },
+  {
     "name": "Crafted",
     "author": "seyhunak",
     "repo": "seyhunak/CraftedObsidianTheme",
@@ -3391,13 +3398,6 @@
     "modes": ["dark"]
   },
   {
-    "name": "Purple Haze",
-    "author": "antonabbac",
-    "repo": "antonabbac/obsidian-purple-haze",
-    "screenshot": "Screenshots/Overview.png",
-    "modes": ["dark"]
-  },
-  {
     "name": "Pitch Black",
     "author": "aterrylu",
     "repo": "aterrylu/obsidian-pitch-black",
@@ -3459,13 +3459,6 @@
     "repo": "catthode/obsidian",
     "screenshot": "screenshot.png",
     "modes": ["dark"]
-  },
-  {
-    "name": "Rain-Washed Sky",
-    "author": "robertttbs",
-    "repo": "robertttbs/obsidian-rain-washed-sky",
-    "screenshot": "rain-washed_sky.png",
-    "modes": ["dark", "light"]
   },
   {
     "name": "Exotic",
@@ -3587,6 +3580,13 @@
     "modes": ["dark", "light"]
   },
   {
+    "name": "Owen Graphite",
+    "author": "Owen lee",
+    "repo": "towishy/Owen-Graphite",
+    "screenshot": "screenshots/light.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Claude Warm",
     "author": "amm10090",
     "repo": "amm10090/claude-warm-obsidian-theme",
@@ -3685,10 +3685,241 @@
     "modes": ["dark", "light"]
   },
   {
+    "name": "Folio",
+    "author": "elijahchan2019",
+    "repo": "elijahchan2019/obsidian-folio-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Biggs",
     "author": "Brian C Biggs",
     "repo": "briancbiggs/biggs-obsidian-theme",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
+  },
+  {
+    "name": "Nothing",
+    "author": "AS Sarb",
+    "repo": "dashedman/obsidian-nothing-theme",
+    "screenshot": "screenshot-0.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "Okudagram",
+    "author": "Jalad",
+    "repo": "jalad25/Okudagram",
+    "screenshot": "assets/screenshot.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "Framer",
+    "author": "TheViviana",
+    "repo": "theviviana/Obsidian-Theme-Framer",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Vellum",
+    "author": "Rohith A",
+    "repo": "rohith-am/Obsidian-Vellum",
+    "screenshot": "Vellum_Screenshot.jpg",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Serendipity",
+    "author": "Micheal Andreuzza",
+    "repo": "michael-andreuzza/serendipity-obsidian",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Sequoia",
+    "author": "Micheal Andreuzza",
+    "repo": "michael-andreuzza/sequoia-obsidian",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "GitHub Flavored Markdown",
+    "author": "Frankie",
+    "repo": "tofrankie/obsidian-gfm-theme",
+    "screenshot": "images/banner.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "macOS",
+    "author": "Stefan Imbesi",
+    "repo": "stefan-imbesi/obsidian-macos-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "EMRALD",
+    "author": "Devon",
+    "repo": "admiral9k/emrald-obsidian-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Dark Knight",
+    "author": "jabaho9523",
+    "repo": "jabaho9523/DarkKnightTheme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Bureau",
+    "author": "Sonophage",
+    "repo": "sonophage/Bureau",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "GitHub Dark Dimmed",
+    "author": "@rgormley",
+    "repo": "rgormley/obsidian-github-dark-dimmed",
+    "screenshot": "imgs/promo.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "Alien",
+    "author": "jabaho9523",
+    "repo": "jabaho9523/AlienTheme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Slytherin",
+    "author": "MatheusZarkov",
+    "repo": "matheuszarkov/slytherin",
+    "screenshot": "Slytherin.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Zenith",
+    "author": "Ryan Bakker",
+    "repo": "carnalmatrix/obsidian-mantle-zenith",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Anarchy",
+    "author": "niedzielawieczur",
+    "repo": "niedzielawieczur/Anarchy",
+    "screenshot": "Screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Misty",
+    "author": "Patrick",
+    "repo": "perinchiang/obsidian-misty-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Atelier",
+    "author": "Subhadip",
+    "repo": "bsbbera/atelier-obsidian",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Lucid",
+    "author": "Subhadip",
+    "repo": "bsbbera/lucid-obsidian",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Zocean",
+    "author": "maniarasan.s",
+    "repo": "maniarasan-zuper/obsidian-zocean",
+    "screenshot": "preview.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Praxis",
+    "author": "voitech",
+    "repo": "voi-tech/obsidian-praxis",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Bumblebee",
+    "author": "KulySocc",
+    "repo": "kulysocc/obsidian-bumblebee",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "One Dark Pro",
+    "author": "Donghang",
+    "repo": "w4t4r/obsidian-one-dark-pro",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "Flexoki Warmer",
+    "author": "sajalverma17",
+    "repo": "sajalverma17/flexoki-warmer",
+    "screenshot": "cover-small.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Deepfield",
+    "author": "Nathan Bost",
+    "repo": "nbost130/deepfield",
+    "screenshot": "cover.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Alice Velvet",
+    "author": "kaymade",
+    "repo": "kaymade/alice-velvet",
+    "screenshot": "alice-velvet-screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Ember",
+    "author": "Rhyd Lewis",
+    "repo": "rhydlewis/obsidian-ember",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Ecdysis",
+    "author": "Kodama Chameleon",
+    "repo": "kodamachameleon/Ecdysis",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "Wolai",
+    "author": "liicos",
+    "repo": "liicos/obsidian-wolai-theme",
+    "screenshot": "screenshot.png ",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Paper Source",
+    "author": "Brightwav3",
+    "repo": "brightwav3/obsidian-paper-source-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Void",
+    "author": "0Crazy-0",
+    "repo": "0crazy-0/obsidian-void",
+    "screenshot": "img/screenshot.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "tokyo-terminal-obsd",
+    "author": "神縁",
+    "repo": "tslst/tokyo-terminal-obsd",
+    "screenshot": "images/screenshot1.png",
+    "modes": ["dark"]
   }
 ]
