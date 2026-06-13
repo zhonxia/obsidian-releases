@@ -1,5 +1,12 @@
 [
   {
+    "id": "mindline",
+    "name": "Mindline",
+    "author": "Qin Bai",
+    "description": "A Mubu-style Markdown outline mind map plugin for Obsidian.",
+    "repo": "zhonxia/obsidian-mindline"
+  },
+  {
     "id": "table-editor-obsidian",
     "name": "Advanced Tables",
     "author": "tgrosinger",
