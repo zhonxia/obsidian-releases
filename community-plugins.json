@@ -33045,5 +33045,12 @@
     "author": "Murat / Codex",
     "description": "This plugin has not been manually reviewed by Obsidian staff. One-click selectable preview PDF export for Obsidian mobile and desktop.",
     "repo": "arias007/obsidian-mobile-pdf-exporter"
+  },
+  {
+    "id": "mindline",
+    "name": "Mindline",
+    "author": "Qin Bai",
+    "description": "A Mubu-style Markdown outline mind map plugin for Obsidian.",
+    "repo": "zhonxia/obsidian-mindline"
   }
 ]
